@@ -1,0 +1,14 @@
+{
+  "id": "zoho-command",
+  "name": "Zoho Command",
+  "description": "Commande /zoho_mail : menu Zoho Mail deterministe (sans tour de modele).",
+  "categories": ["other"],
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

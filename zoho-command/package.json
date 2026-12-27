@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-zoho-command",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Commande /zoho_mail deterministe (menu Zoho Mail, sans LLM) pour OpenClaw.",
+  "private": true,
+  "openclaw": {
+    "extensions": ["./index.mjs"],
+    "compat": {
+      "pluginApi": ">=2026.10.5",
+      "minGatewayVersion": "2026.10.5"
+    }
+  }
+}
